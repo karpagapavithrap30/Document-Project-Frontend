@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-[#07070b] text-zinc-100 antialiased selection:bg-orange-500/30 selection:text-white;
+  }
+}
+
+.mesh-glow {
+  background:
+    radial-gradient(60% 55% at 75% 25%, rgba(168, 85, 247, 0.28), transparent 65%),
+    radial-gradient(50% 50% at 88% 75%, rgba(59, 130, 246, 0.25), transparent 65%),
+    radial-gradient(45% 45% at 20% 80%, rgba(249, 115, 22, 0.16), transparent 65%);
+}
